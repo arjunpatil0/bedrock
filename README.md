@@ -61,7 +61,7 @@ Skills for [five whys](https://github.com/tt-a1i/5-whys-skill) root-cause analys
 
 ## Status
 
-Written and read through by hand. It has not been through a formal evaluation yet; the worked example is the only test so far. Issues and examples welcome.
+Tested against a plain prompt in 5 blind, pre-registered rounds (2026-12). In none of them did it find the premise that sank a plan more often than a plain "what are the weakest assumptions?" prompt. With shell tools available, the plain prompt already checks files, environment and URLs before acting. Treat bedrock as a way to lay out and label premises, not as a detector that beats the base model. Issues and examples welcome.
 
 ## License
 
